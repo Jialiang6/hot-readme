@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">What the skill moves above the fold</title>
+  <desc id="desc">An illustrative before-and-after diagram. A wall of equal text hides the answer. The revised first screen leads with what this is, a first action, proof, and a route to docs.</desc>
+  <rect x="1.5" y="1.5" width="1197" height="517" rx="34" fill="#FFF6E7" stroke="#17130F" stroke-width="3"/>
+  <g font-family="Ubuntu Sans, Helvetica, Arial, sans-serif">
+    <rect x="36" y="36" width="476" height="448" rx="26" fill="#EDE4D6" stroke="#17130F" stroke-width="3"/>
+    <text x="68" y="76" fill="#655D54" font-size="19" font-weight="700" letter-spacing="2.2">BEFORE</text>
+    <g fill="#8F8579">
+      <rect x="68" y="106" width="300" height="14" rx="7"/>
+      <rect x="68" y="134" width="394" height="14" rx="7"/>
+      <rect x="68" y="162" width="360" height="14" rx="7"/>
+      <rect x="68" y="190" width="404" height="14" rx="7"/>
+      <rect x="68" y="218" width="330" height="14" rx="7"/>
+      <rect x="68" y="246" width="384" height="14" rx="7"/>
+      <rect x="68" y="274" width="352" height="14" rx="7"/>
+      <rect x="68" y="302" width="396" height="14" rx="7"/>
+      <rect x="68" y="330" width="326" height="14" rx="7"/>
+      <rect x="68" y="358" width="372" height="14" rx="7"/>
+    </g>
+    <circle cx="77" cy="404" r="6" fill="#FF4B24"/>
+    <text x="94" y="411" fill="#544C44" font-size="20">The answer is near the bottom.</text>
+
+    <rect x="648" y="36" width="516" height="448" rx="26" fill="#FFFDF8" stroke="#17130F" stroke-width="3"/>
+    <text x="680" y="76" fill="#E33B18" font-size="19" font-weight="700" letter-spacing="2.2">AFTER</text>
+    <rect x="680" y="96" width="452" height="326" rx="18" fill="#FFF6E7" stroke="#17130F" stroke-width="3"/>
+    <rect x="704" y="118" width="34" height="34" rx="10" fill="#FF4B24"/>
+    <path d="M714 129h11c3 0 4 1 4 4v10c0 3-1 4-4 4h-11c-3 0-4-1-4-4v-10c0-3 1-4 4-4Z" fill="#FFF6E7"/>
+    <path d="M728 128c1 5 5 7 7 10 4 4 3 10 0 13-2 2-5 2-8 1-4-1-6-5-5-8 0-2 1-4 3-6 0 2 1 3 2 4 0-5 0-9 1-14Z" fill="#FFD166"/>
+    <text x="750" y="141" fill="#655D54" font-size="16" font-weight="700" letter-spacing="1.5">THE FIRST SCREEN</text>
+    <text x="704" y="190" fill="#17130F" font-size="34" font-weight="700" letter-spacing="-0.4">What this is</text>
+    <text x="704" y="222" fill="#4E463E" font-size="19">A one-line outcome for the person</text>
+    <text x="704" y="247" fill="#4E463E" font-size="19">who just landed here.</text>
+    <rect x="704" y="266" width="220" height="44" rx="22" fill="#17130F"/>
+    <text x="726" y="294" fill="#FFF6E7" font-size="18" font-weight="700">Try the first step</text>
+    <path d="M894 288h13m-5-5 5 5-5 5" fill="none" stroke="#FF4B24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="704" y="337" fill="#E33B18" font-size="15" font-weight="700" letter-spacing="1.4">PROOF</text>
+    <rect x="704" y="347" width="404" height="42" rx="12" fill="#EDE4D6"/>
+    <circle cx="724" cy="368" r="5" fill="#17130F"/>
+    <text x="738" y="375" fill="#3F3933" font-size="18">a real result, shown early</text>
+    <text x="704" y="411" fill="#17130F" font-size="18" font-weight="700">Install</text>
+    <text x="770" y="411" fill="#655D54" font-size="18">How it works</text>
+    <text x="900" y="411" fill="#655D54" font-size="18">Docs</text>
+    <circle cx="680" cy="459" r="5" fill="#FF4B24"/>
+    <text x="696" y="466" fill="#4E463E" font-size="20">what · how to try · proof · next</text>
+
+    <circle cx="580" cy="238" r="43" fill="#FF4B24" stroke="#17130F" stroke-width="4"/>
+    <text x="580" y="251" text-anchor="middle" fill="#FFF6E7" font-size="30" font-weight="700" letter-spacing="-1">10s</text>
+    <path d="M526 326h104m-17-15 17 15-17 15" fill="none" stroke="#FF4B24" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,14 +1,27 @@
+<p align="center">
+  <img src="assets/logo.svg" width="128" height="128" alt="hot-readme mark: a README page with a burning corner">
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Jialiang6/hot-readme?label=license&color=FF4B24&style=flat-square" alt="MIT license"></a>
+</p>
+
 # hot-readme
 
-`hot-readme` is an AI skill for writing and rewriting project READMEs. It is meant
-for the moment a stranger opens your repository and gives the page about ten seconds
-to decide whether to stay. The skill keeps that page honest and practical: it does not
-make up benchmarks or download counts, and it puts a working first command before the
-architecture diagram.
+**Your README has ten seconds. Make them count.**
+
+hot-readme is an AI skill that turns a README into a clear first step: what this is,
+who it is for, how to try it, and why to trust it. It does not invent benchmarks,
+download counts, or testimonials.
+
+<p>
+  <a href="#install"><img src="assets/install-cta.png" width="260" alt="Install the skill"></a>
+</p>
+
+[What it changes](#what-it-changes) · [How it works](#how-it-works) · [Documentation](#documentation)
 
 It covers CLI tools, libraries, apps, agent plugins and skills, frameworks, and models.
-All it contains is plain Markdown instructions plus one Python script, so any agent
-that can read a `SKILL.md` can use it.
+Plain Markdown and one Python script; any agent that can read a `SKILL.md` can use it.
 
 ## Install
 
@@ -57,6 +70,11 @@ Most READMEs start with a mission statement and a feature list. That is usually 
 what a visitor needs. They tend to ask four simpler questions: what is this, is it for
 me, how do I try it, and why should I trust it? The skill rebuilds the page around
 those questions.
+
+![Illustrative before-and-after diagram: a wall of text hides the answer, while the revised first screen leads with what this is, how to try it, proof, and a route to docs](assets/first-screen.png)
+
+*An illustration of the method, not a screenshot: the answer moves to the top, and the
+first action arrives with it.*
 
 - It opens with a concrete outcome for a specific audience instead of a slogan.
 - It gives one tested path to a first success near the top.

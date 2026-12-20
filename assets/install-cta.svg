@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="title">
+  <title id="title">Install the skill</title>
+  <rect x="4" y="4" width="512" height="112" rx="56" fill="#17130F"/>
+  <text x="44" y="73" fill="#FFF6E7" font-family="Ubuntu Sans, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">Install the skill</text>
+  <circle cx="440" cy="60" r="36" fill="#FF4B24"/>
+  <path d="M420 60h38m-13-13 13 13-13 13" fill="none" stroke="#17130F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
