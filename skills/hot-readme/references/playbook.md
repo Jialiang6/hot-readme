@@ -46,11 +46,45 @@ title, one to three short paragraphs, possibly badges, and a visual or command.
   links (docs, Discord, demo) are secondary and visually quieter.
 - **Visual:** a logo, screenshot, or GIF that shows the product. Prefer the thing that
   shows the result. Alt text is mandatory.
+- **Identity:** a real logo, screenshot, or compact original mark that makes the page
+  recognisable. Identity is not proof: a logo cannot replace a screenshot, transcript,
+  or evaluation. If the page opens with only a heading and paragraphs, build a deliberate
+  first screen using `references/visual-identity.md`.
 - **Warning or maturity notice:** if the project is a preview, is fork-only, or has a
   known platform restriction, say it here in one sentence. Do not bury it.
 
 Do not put a table of contents above the value proposition. If the README exceeds
 about 200 lines, put the TOC after the first screen and the primary CTA.
+
+## Cover and visual identity
+
+Treat the cover as a composition, not a required banner. The reader should see a
+recognisable mark or product visual, the live project name, one short promise, and one
+clear action before scrolling past the first screen.
+
+- **Use what exists first.** Reuse a real logo, screenshot, mascot, or brand guide. Do
+  not replace valid brand assets with a new style unless the user asks.
+- **Derive new work from the subject.** When no brand asset exists, choose one concrete
+  noun or action from the product and turn it into a simple original mark or typographic
+  device. Avoid generic rockets, robots, sparkles, and stock AI gradients.
+- **Make the agent produce the asset.** Follow the repository's asset conventions for
+  directory and filenames; never assume fixed paths. Generated vector or code-rendered
+  assets are preferable to decorative stock images. A mark should work on both GitHub
+  light and dark themes; a text-bearing illustration should be exported at 2x and
+  checked for clipping.
+- **Keep copy live.** The H1, promise, and CTA must remain readable as text (or alt and
+  visible navigation). Do not trap the only version of the value proposition in an
+  image. A compact image button can accompany a normal link; it does not replace one.
+- **Do not let the cover bury the quick start.** A logo is often enough. A large banner
+  image should not push the primary CTA or the first code block out of the first screen
+  and top third of the README.
+- **Keep illustration honest.** A generated before/after diagram explains a method and
+  must be labelled as illustrative in its caption and alt text. Never generate a fake
+  product screenshot or fake terminal output as proof. Real screenshots come from the
+  current product and are captioned with what to notice.
+
+The full decision table, asset generation rules, theme checks, and verification steps
+are in `references/visual-identity.md`.
 
 ## Quick start
 
@@ -245,6 +279,11 @@ testimonials, or a waitlist as the only action for an open-source project.
 ## Anti-patterns
 
 - Opening with “About us,” company history, or a mission statement.
+- A bare H1 followed by paragraphs when the project could have a clear, compact
+  identity.
+- A decorative banner or generated diagram that pushes the promise, CTA, or install
+  path below the first screen.
+- A generated mock UI, fake transcript, or fake metric presented as real evidence.
 - A badge wall, a wall of logos, or a star-history chart where the value proposition
   should be.
 - A feature dump with no audience, outcomes, or evidence.

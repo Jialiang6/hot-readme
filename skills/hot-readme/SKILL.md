@@ -1,8 +1,8 @@
 ---
 name: hot-readme
-description: Write, rewrite, or audit a project README so a stranger understands the value in 30 seconds, reaches a first success in 5 minutes, and trusts what they read. Use when asked to create or improve a README, prepare an open-source launch, or make a repository easier to adopt ("write a README", "improve our README", "audit this README", "帮我写 README", "优化 README"). Covers CLI tools, libraries, apps, agent plugins/skills, frameworks, and models. Not for full documentation sites, API reference pages, or release notes.
+description: Write, rewrite, or audit a project README so a stranger understands the value in 30 seconds, reaches a first success in 5 minutes, trusts what they read, and sees a recognisable first screen. Use when asked to create or improve a README, prepare an open-source launch, or make a repository easier to adopt ("write a README", "improve our README", "audit this README", "帮我写 README", "优化 README"). Covers CLI tools, libraries, apps, agent plugins/skills, frameworks, and models. Not for full documentation sites, API reference pages, or release notes.
 metadata:
-  version: "1"
+  version: "2"
 ---
 
 # Hot README
@@ -39,6 +39,12 @@ draft only or the repository is read-only, return the Markdown instead of writin
 7. **Match the audience's language.** Write in the language the users of the project
    read. A Chinese project aiming at a global audience should ship English as the
    primary README and link to `README.zh-CN.md` (or equivalent).
+8. **Make the first screen recognisable.** A bare heading and paragraphs are not a
+   cover. Reuse the project's real logo, screenshots, or brand assets when they exist.
+   When they do not, create a compact original identity from the project's own subject,
+   keep the heading and promise as live text, and keep one primary CTA reachable. Never
+   let visual work invent evidence or bury the install path. See
+   `references/visual-identity.md`.
 
 ## Workflow
 
@@ -94,8 +100,19 @@ structure.
 fast" without a number and a source. Add at most four badges (version, license, CI,
 community) and one primary CTA. A badge must be a real image from a badge service or a
 real repository asset; never point an image at a text file or status page to imitate
-one. A logo or screenshot is optional; a real demo asset is better than a decorative
-banner.
+one. A real demo or screenshot is better than a decorative banner.
+
+**Visual identity.** If the page currently opens with only an H1 and paragraphs, or the
+user asks for a more attractive cover, build a deliberate first screen. Do not assume
+fixed filenames, directories, or a banner: inspect existing brand assets and repository
+conventions first, then create the smallest original asset that helps recognition. Use
+an existing logo or real screenshot when one exists. Otherwise derive one concrete
+visual idea from the product, choose a restrained palette and a short promise, and
+generate the mark, button, or explanatory diagram yourself. Keep the Markdown H1 and the
+promise live, make one CTA dominant, and keep the cover compact enough that the first
+code block remains in the top third. A generated diagram is illustrative and must be
+labelled as such; never present generated UI as a real screenshot. Read
+`references/visual-identity.md` for the decision table, generation rules, and checks.
 
 **Quick start.** Use numbered steps only when order matters. Include the supported
 prerequisite versions, the exact command block, a short expected output or success
@@ -142,6 +159,9 @@ Fix every FAIL. Use `--json` for machine-readable output. Then verify by hand:
 - confirm every relative link and image path exists;
 - confirm every number, claim, badge, and compatibility statement traces to the fact
   sheet;
+- when visual assets were added or changed, inspect them at desktop and mobile widths
+  in light and dark themes, check for clipped text, and confirm the first CTA and code
+  block were not pushed out of the first screen / top third;
 - confirm no visible placeholder remains; TODO comments are allowed and must be listed
   in the final report.
 
@@ -157,6 +177,8 @@ bracketed guidance with facts; remove a section only when the repository gives i
 nothing real to say.
 
 ````markdown
+<Optional: a compact real screenshot or an original mark, self-contained for light and dark themes.>
+
 # <Name>
 
 <One sentence: what it does, for whom, and the outcome or pain it removes.>
@@ -213,6 +235,13 @@ if not, add an author-only comment asking for the link. Name the license from
 the repository.>
 ````
 
+For the Lite Path, use an existing logo or real screenshot when the repository has one.
+If it has none and the page reads as a bare heading, create a small original mark or
+typographic device using the rules in `references/visual-identity.md` (or the short
+version above), follow the repository's asset conventions, and keep it compact so the
+first code block stays in the top third. Do not hardcode a fixed directory or filename;
+choose the path from the repository layout.
+
 For archetype-specific changes without the references:
 
 - **Library/SDK:** put a five-to-fifteen-line working example immediately after the
@@ -238,6 +267,7 @@ a check was skipped.
 Load only when needed; the Lite Path above works without them.
 
 - `references/archetypes.md` — full section orders, length targets, and required proof per project type.
+- `references/visual-identity.md` — cover decisions, original mark and diagram generation, theme/accessibility checks, and anti-patterns.
 - `references/playbook.md` — section-by-section writing patterns, growth mechanics, localization, and anti-patterns.
 - `references/case-study.md` — structural analysis of seven high-performing READMEs and what transfers.
 - `references/quality-gate.md` — the 10-point rubric and final checklist.

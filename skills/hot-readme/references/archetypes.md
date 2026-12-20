@@ -23,7 +23,9 @@ record the assumption.
 
 Only use the blocks the project can fill with facts:
 
-1. Hero — name, one-sentence outcome, primary CTA, up to four true badges
+1. Hero — name, one-sentence outcome, primary CTA, up to four true badges, and a
+   deliberate identity device (existing brand asset, real visual, or original mark;
+   not necessarily a banner)
 2. Problem / why this exists
 3. Quick start — prerequisites, commands, expected result, next step
 4. Proof — screenshot, GIF, transcript, before/after, or evaluation

@@ -28,7 +28,11 @@ extensible,” DeepSeek states “everything is a plugin.” The claim is short 
 quote.
 
 The supporting devices vary: badges, a logo, a banner, a hero screenshot. They are
-decoration around the claim, never a replacement for it.
+decoration around the claim, never a replacement for it. Nor are they interchangeable
+with proof: a mark creates recognition, while a screenshot, transcript, or evaluation
+creates evidence. Pi keeps its opening almost entirely typographic; REA and OpenClaw
+build a memorable first screen around a mark. In both cases the promise remains
+readable without the image.
 
 ### 2. Quick start is a first-class section, not an appendix
 
@@ -113,6 +117,10 @@ work.
   the underlying release/CI infrastructure to imitate them.
 - **A contributor wall on a new project.** It adds little for a stranger and pushes
   the useful content down. Community proof should follow the substance.
+- **Copying a reference cover's art direction.** A mascot banner, square logo, or
+  minimal wordmark belongs to its product. Reuse the repository's real brand assets when
+  they exist; otherwise create a simple identity from this project's own subject, and
+  keep the copy live.
 - **Eighteen host headings.** Only make installation this long when the project truly
   supports that many hosts. Otherwise one primary host plus a compatibility table is
   clearer.
@@ -125,6 +133,11 @@ work.
 4. Trust information belongs near installation for anything that executes code.
 5. Short READMEs are legitimate when documentation exists elsewhere. Length is a
    routing decision, not a quality signal.
-6. The highest-leverage edits are usually: rewrite the hero, put a tested quick start
-   near the top, add one real example, replace a feature wall with a goal → doc table,
-   and state limitations honestly.
+6. The highest-leverage edits are usually: rewrite the hero, build a compact visual
+   identity when the opening is generic, put a tested quick start near the top, add one
+   real example, replace a feature wall with a goal → doc table, and state limitations
+   honestly.
+7. Visual identity is a decision, not a fixed asset list. Reuse existing brand assets
+   or derive an original mark, diagram, or typographic device from the project's own
+   subject. Keep it small enough that the promise, CTA, and first command still lead.
+   An illustrative diagram must be labelled as illustrative, not passed off as proof.

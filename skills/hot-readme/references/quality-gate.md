@@ -9,6 +9,8 @@ file.
 
 - No invented facts, numbers, benchmarks, testimonials, compatibility claims, or
   social proof.
+- No generated diagram, mock UI, or illustration is presented as a real screenshot,
+  benchmark, or user result. Illustrative visuals are labelled as such.
 - No visible placeholder text. Missing assets may remain only as
   `<!-- TODO(author): ... -->` comments and must be listed in the final report.
 - Every runnable command was executed, or is explicitly reported as unverified.
@@ -28,7 +30,7 @@ Each item is 0 or 1. There is no partial credit, and “almost” counts as 0.
 | # | Criterion | Earn the point when | Score 0 when |
 |---:|---|---|---|
 | 1 | **Positioning** | The first two sentences name a specific audience, a concrete outcome, and what makes this different. | It only says “a powerful tool” or needs the rest of the README to make sense. |
-| 2 | **First screen** | The first 30 lines contain the name, one-sentence value, one primary CTA, a visual or command, and no more than four badges. | The CTA is below the first screen, the opening is history/about-us, or badges dominate. |
+| 2 | **First screen** | The first 30 lines contain the name, one-sentence value, one primary CTA, a visual or command, no more than four badges, and a deliberate identity device (existing brand asset, real product visual, or original mark/typographic hero) rather than a bare heading. | The CTA is below the first screen, the opening is history/about-us, badges dominate, or the page opens like generic documentation with no visual identity. |
 | 3 | **Quick start completeness** | Prerequisites, exact command sequence, expected success signal, and one next step are present on the primary path. | Any of those four is missing, or alternatives crowd the main path. |
 | 4 | **Proof** | A real screenshot, GIF, transcript, before/after, or evaluation with method appears before mechanism. | Only adjectives or an unsourced number; a fabricated asset; or no TODO for a missing demo. |
 | 5 | **Scanability** | Headings alone outline the project; paragraphs are short; comparisons use tables; TOC exists above ~200 lines. | A feature wall, long unbroken prose, or headings like “Overview” with no information. |
@@ -63,6 +65,12 @@ README.
 - [ ] The one-sentence value names who it is for and what changes for them.
 - [ ] One primary CTA; other links are secondary.
 - [ ] Four or fewer badges, all true.
+- [ ] The cover has a deliberate identity device from existing brand assets or original
+      work derived from the product, not a bare H1 and paragraphs.
+- [ ] The H1, promise, and primary action remain live text (or have text equivalents);
+      essential copy is not trapped only inside an image.
+- [ ] Any visual asset was checked at desktop and mobile widths in light and dark themes;
+      no clipped text, and the CTA/code block stayed in the first screen/top third.
 - [ ] A real visual or command shows the result; images have alt text and captions.
 - [ ] README length is justified; TOC appears only for long files and not above the value proposition.
 
@@ -95,6 +103,9 @@ README.
 | Tagline is “A powerful, modern framework” | Name the user, the task, and the outcome; cut every adjective without evidence. |
 | Quick start needs a paragraph before it | Move the recommended path to the top; move alternatives into a details block. |
 | No screenshot or demo | Use the smallest real transcript or input → output example; leave a TODO for a visual asset. |
+| First screen is correct but looks like generic documentation | Build a compact identity block from existing brand assets or an original mark/diagram; keep the live H1 and promise, make one CTA dominant, and keep install in the top third. See `visual-identity.md`. |
+| Cover banner pushes the promise and install command down | Shrink or remove the banner; use a compact mark or move the visual later. The CTA must remain visible before scrolling. |
+| A generated diagram looks like a real screenshot | Label it as an illustrative diagram in the caption and alt text, keep labels generic, and keep real proof separate. |
 | README is a 600-line manual | Build a goal → doc table, move detail to existing docs, keep trust and quick start in place. |
 | Feature table has 40 rows | Keep the three to six commands people use; link to full reference. |
 | Agent plugin has no safety section | Add what it reads, writes, executes, and sends; list tested hosts and versions. |
