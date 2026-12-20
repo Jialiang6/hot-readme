@@ -17,8 +17,11 @@ file.
 - Every relative link and image path exists.
 - The license name matches the repository; if none exists, it is flagged rather than
   invented.
+- `README.md` is in English by default, and `README-zh.md` is a complete Simplified
+  Chinese translation linked near the top of both files (unless the user opted out).
 - `python3 "${SKILL_DIR:-skills/hot-readme}"/scripts/audit_readme.py README.md`
-  exits with no FAIL.
+  and `python3 "${SKILL_DIR:-skills/hot-readme}"/scripts/audit_readme.py README-zh.md`
+  both exit with no FAIL.
 - Existing valid facts from a prior README are preserved or routed to a destination.
 
 If a hard gate fails, fix it before scoring. Do not trade one gate for a higher score.
@@ -59,6 +62,8 @@ README.
 - [ ] Every command came from the repository or a real run; unverified commands are in my report.
 - [ ] Every number has a source; every compatibility claim names a tested version.
 - [ ] License name matches the repository file.
+- [ ] `README.md` is in English by default and `README-zh.md` is a faithful Simplified
+      Chinese translation with the same commands, paths, links, and structure.
 
 **First screen**
 - [ ] H1 is the project name.
@@ -73,6 +78,8 @@ README.
       no clipped text, and the CTA/code block stayed in the first screen/top third.
 - [ ] A real visual or command shows the result; images have alt text and captions.
 - [ ] README length is justified; TOC appears only for long files and not above the value proposition.
+- [ ] Language links (`[中文](README-zh.md)` and `[English](README.md)`) sit near the top
+      of both files and do not displace the primary CTA.
 
 **Quick start**
 - [ ] Prerequisites include versions and one relevant platform note.
@@ -93,8 +100,8 @@ README.
 - [ ] FAQ answers real questions; limitations are honest.
 - [ ] Contributing and license are present.
 - [ ] Numeric claims are dated or linked to method.
-- [ ] `audit_readme.py` has no FAIL.
-- [ ] The final report lists written file, audit result, commands run, and remaining TODOs.
+- [ ] `audit_readme.py` has no FAIL for `README.md` or `README-zh.md`.
+- [ ] The final report lists written files, audit results, commands run, and remaining TODOs.
 
 ## Common failures and fixes
 

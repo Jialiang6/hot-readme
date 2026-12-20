@@ -2,7 +2,7 @@
 name: hot-readme
 description: Write, rewrite, or audit a project README so a stranger understands the value in 30 seconds, reaches a first success in 5 minutes, trusts what they read, and sees a recognisable first screen. Use when asked to create or improve a README, prepare an open-source launch, or make a repository easier to adopt ("write a README", "improve our README", "audit this README", "帮我写 README", "优化 README"). Covers CLI tools, libraries, apps, agent plugins/skills, frameworks, and models. Not for full documentation sites, API reference pages, or release notes.
 metadata:
-  version: "2"
+  version: "3"
 ---
 
 # Hot README
@@ -11,8 +11,9 @@ A README is a landing page and a router, not a manual. It must answer, in order:
 what is this, why should I care, how do I try it, why should I trust it, and where
 do I go next. Optimize for adoption, not hype. Never invent evidence to look popular.
 
-You produce an edited `README.md` and a short report of gaps. If the user asks for a
-draft only or the repository is read-only, return the Markdown instead of writing it.
+You produce an edited `README.md`, its Simplified Chinese translation `README-zh.md`,
+and a short report of gaps. If the user asks for a draft only or the repository is
+read-only, return both Markdown files instead of writing them.
 
 ## Hard rules
 
@@ -36,9 +37,13 @@ draft only or the repository is read-only, return the Markdown instead of writin
 6. **Do not overwrite valid work.** Read the existing README first and keep every
    accurate fact, command, and link that is still true. Ask only when a conflict blocks
    the structure; otherwise record the assumption in the final report.
-7. **Match the audience's language.** Write in the language the users of the project
-   read. A Chinese project aiming at a global audience should ship English as the
-   primary README and link to `README.zh-CN.md` (or equivalent).
+7. **Default to English, ship Chinese too.** Write `README.md` in English unless the
+   user explicitly asks for another primary language. Unless the user opts out, also
+   write a complete `README-zh.md` in Simplified Chinese and link the pair near the top
+   of both files: `[中文](README-zh.md)` in `README.md` and `[English](README.md)` at
+   the top of `README-zh.md`. Translate the prose, not the code: keep commands, paths,
+   badges, links, and product names unchanged, and mirror the same structure and
+   assets.
 8. **Make the first screen recognisable.** A bare heading and paragraphs are not a
    cover. Reuse the project's real logo, screenshots, or brand assets when they exist.
    When they do not, create a compact original identity from the project's own subject,
@@ -114,6 +119,12 @@ code block remains in the top third. A generated diagram is illustrative and mus
 labelled as such; never present generated UI as a real screenshot. Read
 `references/visual-identity.md` for the decision table, generation rules, and checks.
 
+**Language.** Write `README.md` in English by default and a full Simplified Chinese
+translation in `README-zh.md`. Put the language link near the top of each file:
+`[中文](README-zh.md)` in the English README and `[English](README.md)` in the Chinese
+one. The translation keeps the same section order, commands, paths, links, badges, and
+visual assets; code, flags, and product names stay unchanged.
+
 **Quick start.** Use numbered steps only when order matters. Include the supported
 prerequisite versions, the exact command block, a short expected output or success
 signal, and one next step. Test commands when the environment allows. Mark anything
@@ -151,12 +162,16 @@ Run the mechanical audit. Replace the path if the skill is installed elsewhere:
 
 ```bash
 python3 "${SKILL_DIR:-skills/hot-readme}"/scripts/audit_readme.py README.md
+python3 "${SKILL_DIR:-skills/hot-readme}"/scripts/audit_readme.py README-zh.md
 ```
 
 Fix every FAIL. Use `--json` for machine-readable output. Then verify by hand:
 
+- confirm `README.md` and `README-zh.md` both exist and link to each other near the
+  top; confirm the Chinese file is a faithful translation with unchanged commands,
+  paths, identifiers, and links;
 - execute every runnable command, or label it unverified in the report;
-- confirm every relative link and image path exists;
+- confirm every relative link and image path exists in both README files;
 - confirm every number, claim, badge, and compatibility statement traces to the fact
   sheet;
 - when visual assets were added or changed, inspect them at desktop and mobile widths
@@ -235,6 +250,11 @@ if not, add an author-only comment asking for the link. Name the license from
 the repository.>
 ````
 
+Also produce `README-zh.md` as a complete Simplified Chinese translation of the
+skeleton. Add `[中文](README-zh.md)` near the top of `README.md` and
+`[English](README.md)` at the top of `README-zh.md`, keeping commands, paths, and
+product names unchanged.
+
 For the Lite Path, use an existing logo or real screenshot when the repository has one.
 If it has none and the page reads as a bare heading, create a small original mark or
 typographic device using the rules in `references/visual-identity.md` (or the short
@@ -258,9 +278,9 @@ For archetype-specific changes without the references:
 
 ### 7. Report back
 
-Report in under 150 words: what file was written, audit result, which commands were
-actually executed, and any remaining TODO assets or questions. Do not claim success if
-a check was skipped.
+Report in under 150 words: what files were written (`README.md` and `README-zh.md`),
+audit results for both, which commands were actually executed, and any remaining TODO
+assets or questions. Do not claim success if a check was skipped.
 
 ## Reference map
 

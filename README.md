@@ -76,6 +76,8 @@ those questions.
 *An illustration of the method, not a screenshot: the answer moves to the top, and the
 first action arrives with it.*
 
+- It writes the primary `README.md` in English by default and ships a complete
+  `README-zh.md` Chinese translation linked from the top of both files.
 - It opens with a concrete outcome for a specific audience instead of a slogan.
 - It gives one tested path to a first success near the top.
 - It shows a real result before explaining how the project works.
@@ -121,8 +123,10 @@ Every result has to pass these checks:
 - Four or fewer badges, and each one comes from a real source.
 - The first screen has a deliberate visual identity, and any generated diagram is
   labelled as illustrative rather than shown as a real screenshot.
+- The primary README is in English by default, with a linked Chinese translation in
+  `README-zh.md`.
 - Every relative link and image path exists.
-- The audit script reports zero failures.
+- The audit script reports zero failures for both README files.
 - The ten-point review scores at least eight, with positioning, quick start, and
   truthfulness required to pass.
 

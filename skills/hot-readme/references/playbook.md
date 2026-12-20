@@ -50,6 +50,8 @@ title, one to three short paragraphs, possibly badges, and a visual or command.
   recognisable. Identity is not proof: a logo cannot replace a screenshot, transcript,
   or evaluation. If the page opens with only a heading and paragraphs, build a deliberate
   first screen using `references/visual-identity.md`.
+- **Language link:** when `README-zh.md` ships, place `[中文](README-zh.md)` near the
+  top without letting it compete with the primary CTA.
 - **Warning or maturity notice:** if the project is a preview, is fork-only, or has a
   known platform restriction, say it here in one sentence. Do not bury it.
 
@@ -241,8 +243,12 @@ easy to try. Focus on these levers:
    a chat. Caption it so the value survives without context.
 5. **Fit:** compatibility and migration sections answer “will it work with what I
    already have?” This converts evaluations into trials.
-6. **Localization:** if the audience is bilingual, ship a primary README and localized
-   versions linked from the top. Keep commands, paths, and product names unchanged.
+6. **Localization:** write `README.md` in English by default and ship a complete
+   `README-zh.md` in Simplified Chinese. Link the pair near the top of both files
+   (`[中文](README-zh.md)` in `README.md`, `[English](README.md)` in `README-zh.md`).
+   Translate meaning, not code: keep commands, paths, identifiers, links, and product
+   names unchanged. If the user explicitly requests a different primary language,
+   honor it and still provide Chinese unless they opt out.
 7. **Language and voice:** direct, active, second person. Short paragraphs. Concrete
    nouns. Personality is optional and should follow the product's own voice; never add
    jokes to compensate for missing substance.
@@ -275,6 +281,8 @@ testimonials, or a waitlist as the only action for an open-source project.
 5. Preserve exact license text references, security contacts, and migration warnings.
 6. After drafting, diff mentally: every old fact must be somewhere in the new README
    or a linked destination.
+7. Create or update `README-zh.md` in the same pass, keep its facts and commands in
+   sync, and maintain the language links near the top of both files.
 
 ## Anti-patterns
 
